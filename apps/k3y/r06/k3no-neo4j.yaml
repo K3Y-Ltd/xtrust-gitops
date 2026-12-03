@@ -1,0 +1,14 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  name: k3no-neo4j
+  namespace: k3y
+spec:
+  encryptedData:
+    NEO4J_PASSWORD: AgBCbKzzTVI6dCyiibfbhdiYTwRQdB7khvwCreMgHNHB7WFQuPdtNwgaztdZ6QEOWQcoJFVnYNJ7Rckb3pJ9rsxW32c25IRGXmb9T0TIhsB9e/FwSt2Ud/FW2acVanw47nWJUUrlmVERGM/VntYFOasVTJlrCof+5AH43OZr6u+V/9dw82ot7U+l8vrY94aFsPQAqBjWLuME7dKU6orhghbpkED/rWDBNI2LmWk+00IojBK487L9fPmR0w/E51wTE/9mv2jtb6BATle47RtIo4yM2O1pScxeaV9GO4fvHqV3ZL++zFvYWjJq3AGcA3QxQxHMGEuwPLKX3Hr9JaTN4FtHdnXsFT0nprBkNUTifoG1qNppoKfsISAqvY5HHKNHQu7/t0WQiyS48qibi9XUbeBw9QloDip0gCi7oZOVgfS79xbS/26PVR3nl4qUh9AexLgAVYyZvoDhpNT9bmuEMKvdU0r+qC2DXp4jzpBmjxErnZLFBPMiCpd2cw2LlnkI2zB5MJzb8yqg3RZZfH8tW77knKwVirCc1FhBIotbPCrpDDjFEXmPCMZaAap6v46/u3UsfA7LrPtm8u2/vJGIEWkrY+3DN/Fsyh26uGh+EvcBhAVNKyCaYz0VrL61WnFVmHwHVrM2gutxbqKS8KzIW+Qjr7Hman2Y0VnlQBC9a7EMtfgWuQOftcztOt0UVFRC5CkZe2dkjX4Qfqar5nWB4X7Z5+Buhs/wXit9af3X1IR+qA==
+  template:
+    metadata:
+      name: k3no-neo4j
+      namespace: k3y
+    type: Opaque
